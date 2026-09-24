@@ -1,6 +1,6 @@
 # Shaleen Global website
 
-Static website for Shaleen Global. This update preserves the eight service categories, logo, WhatsApp contact, and the [live 30-minute Cal.com booking page](https://cal.com/shaleenglobal/30min) from the original site.
+Static website for Shaleen Global. This update preserves the original service categories, logo, WhatsApp contact, and the [live 30-minute Cal.com booking page](https://cal.com/shaleenglobal/30min). It also adds the forms and filing service, recruitment and training wording, Georgetown address, and Facebook handle supplied in the business flyer.
 
 ## Booking and contact
 
@@ -10,10 +10,10 @@ This site has no booking form, server, database, analytics, or tracking code. It
 
 ## Editing
 
-- `index.html` contains the page copy, eight service cards, price, hours, WhatsApp links, payment instructions, email, and Cal.com URL. Review those details whenever they change.
+- `index.html` contains the page copy, nine service cards, price, hours, WhatsApp links, payment instructions, address, email, Facebook handle, and Cal.com URL. Review those details whenever they change.
 - `styles.css` contains the design and responsive layout.
 - `app.js` only enhances the mobile menu, email copy button, and copyright year. The services and booking link remain usable without JavaScript.
-- `assets/` contains the original brand logo and favicon.
+- `assets/` contains optimized versions of the circular brand logo and favicon.
 - `_headers` supplies security headers when deployed on Cloudflare Pages. The HTML also has a CSP meta tag for hosts that cannot set response headers.
 
 Never put passwords, API keys, private documents, customer data, or payment records in this public repository.
@@ -24,7 +24,7 @@ Open `index.html` in a browser or serve this directory with any static web serve
 
 ## Hosting from GitHub
 
-Use this GitHub repository as the source for a static host that permits a business website, such as Cloudflare Pages. In Cloudflare Pages, connect the repository, use no build command, and serve the repository root as the output directory so `_headers` is deployed alongside `index.html`. Configure a custom domain and HTTPS in the hosting dashboard if desired. Review the deployed response headers and links after migration.
+Use this GitHub repository as the source for a static host that permits a business website, such as Cloudflare Pages. In Cloudflare Pages, connect the repository, use `exit 0` as the build command, and serve the repository root (`.`) as the output directory so `_headers` is deployed alongside `index.html`. Configure a custom domain and HTTPS in the hosting dashboard if desired. Review the deployed response headers and links after migration.
 
 GitHub Pages' [published limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) exclude use as free hosting for an online business. The current GitHub Pages URL may remain available during migration, but `_headers` applies only on Cloudflare Pages; the CSP meta tag provides a narrower interim policy on GitHub Pages.
 

@@ -126,6 +126,7 @@ details.svc summary::-webkit-details-marker{display:none}
 details[open] .chev{transform:rotate(180deg)}
 .svc-body{padding:0 1.3rem 1.3rem 1.3rem}
 .svc-body ul{list-style:none;border-top:1px dashed var(--line);padding-top:1rem;margin-bottom:1.1rem}
+.svc-body > p{border-top:1px dashed var(--line);padding-top:1rem;margin-bottom:1.1rem;color:var(--slate);font-size:.95rem}
 .svc-body li{
   padding:.34rem 0 .34rem 1.6rem;position:relative;color:var(--ink);font-size:.95rem;
 }
@@ -243,6 +244,7 @@ footer{background:var(--ink);color:#BBD4E6;padding:2.6rem 0 2rem}
 .chip .dot-blue{background:var(--deep);box-shadow:0 0 0 4px rgba(27,117,188,.15)}
 .payrow-first{margin-top:.9rem}
 .about-intro{color:var(--slate);margin-top:.8rem;max-width:58ch}
+.about-benefits{color:var(--slate);margin-top:.8rem;max-width:58ch}
 .contact-email-icon{color:var(--deep)}
 .contact-action{margin-top:1rem}
 .payment-action{margin-top:1.1rem}

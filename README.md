@@ -4,9 +4,11 @@ Static website for Shaleen Global. This update preserves the original service ca
 
 ## Booking and contact
 
-The **View available times on Cal.com** button opens the live schedule in a new tab. Cal.com shows available slots in the visitor's local time zone. The site retains the existing GYD 15,000 consultation fee, Guyana business hours, and pending-until-payment process. WhatsApp contact and payment proof are separate actions.
+The **View available times on Cal.com** button opens the live schedule in a new tab. Cal.com shows available slots in the visitor's local time zone. The site retains the GYD 15,000 consultation fee and Guyana business hours. Clients request a time, pay by MMG, Western Union, MoneyGram, or wire transfer using instructions provided on WhatsApp, and receive Shaleen Global's confirmation only after payment is verified. Sending payment proof alone is not confirmation.
 
-This site has no booking form, server, database, analytics, or tracking code. It does not store appointment details. Cal.com receives information visitors enter when they open and use its booking page. WhatsApp receives messages and attachments visitors choose to send. The site advises visitors to hide unrelated account details in payment screenshots.
+Before publishing, enable **Requires Confirmation** for the `30min` event in Cal.com: **Event Types → 30min → Advanced Settings → Requires Confirmation → Save**. The public event data showed this setting turned off on 24 September 2026, which means Cal.com may automatically confirm unpaid requests despite the site's payment policy. Only approve a request in Cal.com after verifying payment. [Cal.com's instructions](https://cal.com/blog/requires-confirmation-feature-calcom) describe this setting.
+
+This site has no booking form, server, database, analytics, or tracking code. It does not store appointment details. Cal.com receives information visitors enter when they open and use its booking page. WhatsApp receives messages and attachments visitors choose to send. The site advises visitors to hide unrelated account details in receipts or transfer references.
 
 ## Editing
 
